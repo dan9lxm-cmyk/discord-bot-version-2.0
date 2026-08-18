@@ -1,0 +1,216 @@
+{
+  "channels": {
+    "welcome": {
+      "name": "📌｜правила",
+      "type": "text",
+      "id": 1538989425156030524
+    },
+    "role_change": {
+      "name": "🎭｜выбор-ролей",
+      "type": "text",
+      "id": 1538989426913316885
+    },
+    "greeting": {
+      "name": "👋｜приветственный",
+      "type": "text",
+      "id": 1538989428578586714
+    },
+    "general": {
+      "name": "💬｜общий-чат",
+      "type": "text",
+      "id": 1538989430289862819
+    },
+    "bots": {
+      "name": "🎲｜боты-и-развлечения",
+      "type": "text",
+      "id": 1538989431250485351
+    },
+    "media": {
+      "name": "📸｜фото-и-мемы",
+      "type": "text",
+      "id": 1538989433410555934
+    },
+    "music": {
+      "name": "🎵｜музыкальный-салон",
+      "type": "text",
+      "id": 1538989435696324709
+    },
+    "lfg": {
+      "name": "📢｜поиск-команды",
+      "type": "text",
+      "id": 1538989436568866847
+    },
+    "games": {
+      "name": "🎮｜игровой-клуб",
+      "type": "text",
+      "id": 1538989438309367808
+    },
+    "cinema": {
+      "name": "🎬｜кино-и-сериалы",
+      "type": "text",
+      "id": 1538989439538438174
+    },
+    "art": {
+      "name": "🖌️｜творческая-мастерская",
+      "type": "text",
+      "id": 1538989440821633195
+    },
+    "books": {
+      "name": "📚｜книги-и-подкасты",
+      "type": "text",
+      "id": 1538989441820131429
+    },
+    "archive": {
+      "name": "📦｜архив",
+      "type": "text",
+      "id": 1538989443527090337
+    },
+    "error": {
+      "name": "🐛｜ошибки-бота",
+      "type": "text",
+      "id": 1538989444822990938
+    },
+    "modlog": {
+      "name": "🛡｜журнал-действий",
+      "type": "text",
+      "id": 1538989446219829248
+    },
+    "alt_check": {
+      "name": "🔍｜проверка-альтов",
+      "type": "text",
+      "id": 1538989447369199718
+    },
+    "voice_main": {
+      "name": "🔊 Главный зал",
+      "type": "voice",
+      "id": 1538989453203480596
+    },
+    "voice_music": {
+      "name": "🎵 Музыкальный салон",
+      "type": "voice",
+      "id": 1538989454247858237
+    },
+    "voice_afk": {
+      "name": "😴 Тихая комната",
+      "type": "voice",
+      "id": 1538989455929647165
+    },
+    "voice_game_1": {
+      "name": "🎯 Игровая #1",
+      "type": "voice",
+      "id": 1538989457263304777
+    },
+    "voice_game_2": {
+      "name": "🎯 Игровая #2",
+      "type": "voice",
+      "id": 1538989458727112836
+    },
+    "voice_hub": {
+      "name": "➕ Создать комнату",
+      "type": "voice",
+      "id": 1538989460098654359
+    },
+    "category_welcome": {
+      "name": "🏠 ВХОДНАЯ ЗОНА",
+      "type": "category"
+    },
+    "category_chat": {
+      "name": "💬 ОБЩЕНИЕ",
+      "type": "category"
+    },
+    "category_games": {
+      "name": "🎮 ИГРЫ",
+      "type": "category"
+    },
+    "category_media": {
+      "name": "🎬 ТВОРЧЕСТВО И МЕДИА",
+      "type": "category"
+    },
+    "category_admin": {
+      "name": "🏛️ СЛУЖЕБНАЯ",
+      "type": "category"
+    },
+    "category_voice": {
+      "name": "🎤 ГОЛОСОВЫЕ КАНАЛЫ",
+      "type": "category"
+    }
+  },
+  "roles": {
+    "newbie": {
+      "name": "Новичок",
+      "color": "#95A5A6"
+    },
+    "main": {
+      "name": "🌸・Странник",
+      "color": "#3498DB"
+    },
+    "mentor": {
+      "name": "📜・Наставник",
+      "color": "#F1C40F"
+    },
+    "alt_quarantine": {
+      "name": "🕵️・Проверка",
+      "color": "#E74C3C"
+    },
+    "age": {
+      "Меньше 16": {
+        "color": "#A8D5BA",
+        "emoji": "🧒"
+      },
+      "16-17": {
+        "color": "#85C1E9",
+        "emoji": "🧑"
+      },
+      "18-24": {
+        "color": "#2ECC71",
+        "emoji": "👤"
+      },
+      "25-29": {
+        "color": "#F39C12",
+        "emoji": "🧓"
+      },
+      "30+": {
+        "color": "#E74C3C",
+        "emoji": "👴"
+      }
+    },
+    "gender": {
+      "male": {
+        "name": "Воин",
+        "color": "#5DADE2",
+        "emoji": "⚔️"
+      },
+      "female": {
+        "name": "Хранительница",
+        "color": "#F1948A",
+        "emoji": "🏮"
+      },
+      "other": {
+        "name": "Дух",
+        "color": "#AF7AC5",
+        "emoji": "🌙"
+      }
+    }
+  },
+  "settings": {
+    "inactive_hours": 1,
+    "cooldown_enabled": false,
+    "cooldown_hours": 6,
+    "ai_greet_enabled": true,
+    "quote_cd": 60,
+    "max_chats_per_application": 3,
+    "welcome_style": "modern",
+    "structure_template": "neutral"
+  },
+  "welcome": {
+    "style": "modern",
+    "custom_title": null,
+    "custom_description": null,
+    "custom_color": null,
+    "custom_footer": null
+  },
+  "structure": {
+    "template": "neutral",
+    "custom": null
+  }
+}
